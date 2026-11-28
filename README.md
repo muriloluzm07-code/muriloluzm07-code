@@ -117,9 +117,9 @@ A atividade também envolveu trabalho em equipe, colaboração e utilização de
 
 Estou aberto a oportunidades de aprendizado, colaboração e desenvolvimento de projetos na área de tecnologia.
 
-**E-mail:** muriloluzm@gmail.com
-
 **WhatsApp:** +55 (61) 99327-0325
+
+**E-mail:** muriloluzm@gmail.com
 
 **Instagram:** [@muriloluzm](https://www.instagram.com/muriloluzm/)
 
