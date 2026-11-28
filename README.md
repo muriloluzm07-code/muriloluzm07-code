@@ -49,13 +49,6 @@ Projeto acadêmico voltado à experiência do usuário (Ux) com o objetivo de co
 - link: https://miro.com/app/board/uXjVGrZ39eA=/?share_link_id=985268310803
 - link: https://www.figma.com/design/9sqB3UD3nevmQ0eVgxeWIK/Sistema-ReservEI?m=auto&t=dX4vYFQbFcwSwF92-6
 
-## Desafio colaborativo 
-Projeto de programação desenvolvido como exercício prático para aprimorar conhecimentos em lógica de programação construindo uma calculadora simples em Python,, bem como o trabalho em grupo junto com o controle de versão com Git e GitHub.
-
-## Participação em eventos
-- BB digital week;
-- Curso de Algorítmos e Lógica de programação direcionado pela mestra em Ciência da Informação Kadidja Valéria;
-
 ## Portfólio Oficial — Desenvolvimento Web
 
 Projeto pessoal desenvolvido com o objetivo de apresentar minha trajetória acadêmica, habilidades, certificados e projetos na área de Engenharia de Software.
@@ -73,10 +66,15 @@ Durante o desenvolvimento, trabalhei com:
 - Publicação e hospedagem utilizando GitHub Pages.
 
 **Tecnologias:** HTML5, CSS3, JavaScript, Git e GitHub.
-
 **Repositório:** https://github.com/muriloluzm07-code/portfolio-oficial
-
 **Acesso ao projeto:** [Adicionar link do GitHub Pages]
+
+## Desafio colaborativo 
+Projeto de programação desenvolvido como exercício prático para aprimorar conhecimentos em lógica de programação construindo uma calculadora simples em Python,, bem como o trabalho em grupo junto com o controle de versão com Git e GitHub.
+---
+## Participação em eventos
+- BB digital week;
+- Curso de Algorítmos e Lógica de programação direcionado pela mestra em Ciência da Informação Kadidja Valéria;
 ---
 
 ### Atualmente aprendendo
