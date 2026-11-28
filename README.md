@@ -117,14 +117,13 @@ A atividade também envolveu trabalho em equipe, colaboração e utilização de
 
 Estou aberto a oportunidades de aprendizado, colaboração e desenvolvimento de projetos na área de tecnologia.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/murilo-araújo-a730b5408)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muriloluzm07-code)
-
 **E-mail:** muriloluzm@gmail.com
 
 **WhatsApp:** (61) 99327-0325
 
 **Instagram:** [@muriloluzm](https://www.instagram.com/muriloluzm/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/murilo-araújo-a730b5408)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muriloluzm07-code)
 
 ---
 
