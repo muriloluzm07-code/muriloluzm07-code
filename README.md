@@ -1,4 +1,4 @@
-# Opa, tranquilo?!
+# Opa, tranquilo?!;)
 # Seja bem-vindo ao meu perfil, sou o Murilo Araújo
 # Estudante de Engenharia de Software | UDF
 
