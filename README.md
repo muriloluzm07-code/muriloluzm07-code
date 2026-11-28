@@ -67,7 +67,7 @@ Durante o desenvolvimento, trabalhei com:
 
 **Tecnologias:** HTML5, CSS3, JavaScript, Git e GitHub.
 **Repositório:** https://github.com/muriloluzm07-code/portfolio-oficial
-**Acesso ao projeto:** [Adicionar link do GitHub Pages]
+**Acesso ao projeto:** https://muriloluzm07-code.github.io/portfolio-oficial/
 
 ## 3.Desafio colaborativo 
 Projeto de programação desenvolvido como exercício prático para aprimorar conhecimentos em lógica de programação construindo uma calculadora simples em Python,, bem como o trabalho em grupo junto com o controle de versão com Git e GitHub.
