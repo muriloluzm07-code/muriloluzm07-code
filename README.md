@@ -56,6 +56,27 @@ Projeto de programação desenvolvido como exercício prático para aprimorar co
 - BB digital week;
 - Curso de Algorítmos e Lógica de programação direcionado pela mestra em Ciência da Informação Kadidja Valéria;
 
+## Portfólio Oficial — Desenvolvimento Web
+
+Projeto pessoal desenvolvido com o objetivo de apresentar minha trajetória acadêmica, habilidades, certificados e projetos na área de Engenharia de Software.
+
+O portfólio foi desenvolvido utilizando **HTML5, CSS3 e JavaScript**, com foco em uma interface moderna, identidade visual própria, organização de conteúdo e experiência do usuário.
+
+Durante o desenvolvimento, trabalhei com:
+- Estruturação de páginas utilizando HTML5;
+- Estilização e criação de identidade visual com CSS3;
+- Implementação de funcionalidades interativas com JavaScript;
+- Desenvolvimento de interface responsiva para diferentes dispositivos;
+- Efeitos visuais, animações e interações;
+- Organização de arquivos e diretórios do projeto;
+- Controle de versão com Git e GitHub;
+- Publicação e hospedagem utilizando GitHub Pages.
+
+**Tecnologias:** HTML5, CSS3, JavaScript, Git e GitHub.
+
+**Repositório:** https://github.com/muriloluzm07-code/portfolio-oficial
+
+**Acesso ao projeto:** [Adicionar link do GitHub Pages]
 ---
 
 ### Atualmente aprendendo
