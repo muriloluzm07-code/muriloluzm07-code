@@ -131,4 +131,4 @@ Estou aberto a oportunidades de aprendizado, colaboração e desenvolvimento de 
 
 Obrigado por visitar meu perfil! 
 
-*Aprendendo, desenvolvendo e evoluindo um projeto de cada vez.*
+*Aprendendo a aprender.*
