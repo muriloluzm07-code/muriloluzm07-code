@@ -33,10 +33,11 @@ Atualmente, estudo e desenvolvo conhecimentos nas seguintes tecnologias:
 **Áreas de interesse**
 
 - Engenharia de Software
-- UX/UI Design
-- Engenharia de Requisitos
+- UX/UI
+- Design
+- Requisitos de Software
 - Inteligência Artificial
-- Desenvolvimento de Software
+- Desenvolvimento de Sistemas 
 - Suporte técnico
 
 ---
